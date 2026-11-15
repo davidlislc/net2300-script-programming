@@ -1,0 +1,31 @@
+#!/usr/bin/expect -f
+# secure_copy.exp
+
+# 1. Set global timeout to 10 seconds
+set timeout 10
+
+# 2. Grab arguments passed from the shell
+set target_ip 10.60.10.230
+set target_pass P@ssw0rd!123
+
+# 3. Spawn the secure copy command
+spawn scp /etc/passwd user@$target_ip:~/files/
+
+# 4. Handle interactive prompts using pattern matching
+expect {
+    -re "Are you sure you want to continue connecting" {
+        send "yes\r"
+        exp_continue
+    }
+    -re "password:" {
+        send "$target_pass\r"
+    }
+    timeout {
+        puts "[-] Error: Connection timed out waiting for prompt."
+        exit 1
+    }
+}
+
+# 5. Wait for the file transfer process to finish completely
+expect eof
+puts "\n[+] File transfer completed successfully!"
