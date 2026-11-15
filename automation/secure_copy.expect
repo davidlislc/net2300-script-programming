@@ -28,4 +28,4 @@ expect {
 
 # 5. Wait for the file transfer process to finish completely
 expect eof
-puts "\n[+] File transfer completed successfully!"
+puts "\n File transfer completed successfully!"
