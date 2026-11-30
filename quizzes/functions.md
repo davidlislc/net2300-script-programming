@@ -126,14 +126,7 @@
 - C) local varname
 - D) var varname
 
-**19. In the provided 'multiply' function example, how is the output captured into a variable?**
-
-- A) result=multiply 4 5
-- B) result=$(multiply 4 5)
-- C) result=<multiply 4 5>
-- D) result=return multiply 4 5
-
-**20. If a function executes 'ls /nonexistent' followed by 'return 0', what will '$?' be after the function call?**
+**19. If a function executes 'ls /nonexistent' followed by 'return 0', what will '$?' be after the function call?**
 
 - A) 1
 - B) 2

@@ -21,49 +21,42 @@
 - C) Job monitoring and output processing
 - D) System Administration automation
 
-**4. Who developed the original Bourne Shell (sh)?**
-
-- A) Bill Joy
-- B) David Korn
-- C) Steven Bourne
-- D) David Li
-
-**5. What does the 'bash' shell stand for?**
+**4. What does the 'bash' shell stand for?**
 
 - A) Basic Allied Shell
 - B) Bourne Again Shell
 - C) Binary Advanced Shell
 - D) Built-in Application Shell
 
-**6. In a shell script, what is the purpose of the first line: #!/bin/sh?**
+**5. In a shell script, what is the purpose of the first line: #!/bin/sh?**
 
 - A) It is a comment describing the script's name.
 - B) It tells the OS which interpreter to use to run the script.
 - C) It deletes the /bin/sh directory.
 - D) It is a command to display the version of the shell.
 
-**7. Which character is used to indicate a comment in a shell script?**
+**6. Which character is used to indicate a comment in a shell script?**
 
 - A) //
 - B) /*
 - C) #
 - D) --
 
-**8. Which command makes a script file executable for the user?**
+**7. Which command makes a script file executable for the user?**
 
 - A) chmod u+x scriptfilename.sh
 - B) run +x scriptfilename.sh
 - C) exec scriptfilename.sh
 - D) open u+x scriptfilename.sh
 
-**9. In the context of the chmod command, what does the letter 'a' stand for?**
+**8. In the context of the chmod command, what does the letter 'a' stand for?**
 
 - A) Admin
 - B) All
 - C) Archive
 - D) Access
 
-**10. How do you execute a shell script named 'myscript.sh' once it has been made executable?**
+**9. How do you execute a shell script named 'myscript.sh' once it has been made executable?**
 
 - A) run myscript.sh
 - B) start myscript.sh
